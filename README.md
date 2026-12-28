@@ -15,7 +15,6 @@ Building responsive web applications and practical software solutions.
 
 ## 👩‍💻 About Me
 
-- 🎓 MCA Graduate
 - 💻 Full Stack Developer with hands-on development experience.
 - 🌐 Interested in frontend and backend development.
 - 🚀 Building responsive applications and REST APIs.
